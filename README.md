@@ -25,7 +25,7 @@ WebStation-G21/
 | 要改的 | 位置 |
 |---|---|
 | 小组编号 `G21` | 文件夹名 `WebStation-G21`、所有页面页脚、首页“关于我们” |
-| 报告 | `reports/` 中是按模板填好的示例报告（.docx，可用 Word / Pages 编辑），每人请按自己的实际情况修改，再导出 PDF 覆盖 `WebStation-G21/document/学号姓名.pdf`。封面“指导教师”需自行填写 |
+| 报告 | `reports/` 中是按模板填好的示例报告（.docx，可用 Word / Pages 编辑），每人请按自己的实际情况修改，再导出 PDF 覆盖 `WebStation-G21/document/学号姓名.pdf` |
 
 建议用 VSCode 的“在文件夹中替换”（Ctrl+Shift+H）批量替换。
 
