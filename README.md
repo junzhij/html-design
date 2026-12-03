@@ -12,6 +12,7 @@ WebStation-G21/
 │   ├── summer.html  xiazhi.html     刘丰（夏）
 │   ├── autumn.html  qiufen.html     王廉辰（秋）
 │   └── winter.html  dongzhi.html    江隽知（冬）
+│   └── paper/                 子网站“龙游皮纸”（来自 junzhij/paper-origin 的 site/，自带 assets/）
 ├── css/style.css       公共外部样式
 ├── js/main.js          显示日期/当前节气、表单提示（约 80 行）
 ├── image/              9 张 JPG 图片（AI 生成）
